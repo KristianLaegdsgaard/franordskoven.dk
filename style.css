@@ -23,28 +23,37 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
 
 .hero {
   position: relative;
-  background: linear-gradient(180deg, #16291f 0%, var(--forest) 60%, var(--moss) 100%);
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(180deg, rgba(22,41,31,.55) 0%, rgba(31,58,46,.70) 60%, rgba(31,58,46,.85) 100%),
+    url("/images/savvaerk.jpg") center 40% / cover no-repeat,
+    var(--forest);
   color: var(--cream);
   text-align: center;
   padding: 4rem 1.25rem 9rem;
   overflow: hidden;
 }
+.hero-text {
+  background: rgba(22,41,31,.55);
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(244,239,230,.18);
+  border-radius: 16px;
+  padding: 1.5rem 2.25rem 1.75rem;
+  max-width: 640px;
+}
+.hero h1, .hero p { text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 .hero .trees {
   position: absolute;
   left: 0; right: 0; bottom: -1px;
   width: 100%; height: 140px;
   display: block;
 }
-.portrait {
-  width: 180px; height: 180px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid var(--cream);
-  box-shadow: 0 10px 30px rgba(0,0,0,.35);
-  background: var(--moss);
-}
-.hero h1 { font-size: 2.6rem; margin: 1.25rem 0 .25rem; letter-spacing: .5px; }
-.hero p { margin: 0; color: var(--fern); font-size: 1.15rem; }
+.hero h1 { font-size: 2.6rem; margin: 0 0 .25rem; letter-spacing: .5px; }
+.hero p { margin: 0; color: #cfe3d2; font-size: 1.15rem; }
 
 main {
   flex: 1;
