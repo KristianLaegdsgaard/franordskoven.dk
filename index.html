@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Franordskoven</title>
+  <meta name="description" content="Kristian Lægdsgaard – projekter, udvikling og hjemmeautomation.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">franordskoven.dk</a>
+    <nav>
+      <a href="/" class="active">Home</a>
+      <a href="/projects/">Projects</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Hi, I'm Kristian 👋</h1>
+    <p class="lead">This is my corner of the web – a home for development projects, home automation experiments and whatever else I'm building.</p>
+
+    <div class="grid">
+      <a class="card" href="/projects/">
+        <h3>🛠️ Projects</h3>
+        <p>Things I'm building and tinkering with.</p>
+      </a>
+      <a class="card" href="/projects/#home-automation">
+        <h3>🏠 Home automation</h3>
+        <p>Smart home setups, sensors and dashboards.</p>
+      </a>
+      <a class="card" href="/about.html">
+        <h3>👤 About me</h3>
+        <p>Who I am and how to reach me.</p>
+      </a>
+    </div>
+  </main>
+
+  <footer>© <span id="y"></span> Kristian Lægdsgaard · franordskoven.dk</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

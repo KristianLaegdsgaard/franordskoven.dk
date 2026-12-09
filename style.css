@@ -1,0 +1,42 @@
+:root {
+  --bg: #0f1115;
+  --card: #181b22;
+  --text: #e6e8ec;
+  --muted: #9aa3b2;
+  --accent: #4fb38a;
+  --max: 860px;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f7f8fa; --card: #ffffff; --text: #1d2330; --muted: #5b6475; --accent: #2f855a; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+a { color: var(--accent); }
+header, main, footer { max-width: var(--max); margin: 0 auto; padding: 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; }
+header .logo { font-weight: 700; text-decoration: none; color: var(--text); font-size: 1.15rem; }
+nav a { margin-left: 1rem; text-decoration: none; color: var(--muted); }
+nav a:hover, nav a.active { color: var(--accent); }
+h1 { font-size: 2.2rem; margin-bottom: .25rem; }
+.lead { color: var(--muted); font-size: 1.15rem; margin-top: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid transparent;
+  transition: border-color .15s;
+}
+a.card:hover { border-color: var(--accent); }
+.card h3 { margin: 0 0 .35rem; }
+.card p { margin: 0; color: var(--muted); font-size: .95rem; }
+.tag { display: inline-block; font-size: .75rem; color: var(--accent); margin-top: .6rem; }
+footer { color: var(--muted); font-size: .85rem; margin-top: 3rem; }
