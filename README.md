@@ -1,7 +1,7 @@
 ﻿# franordskoven.dk
 
-Personal website hosted on GitHub Pages.
+Personlig hjemmeside hostet på GitHub Pages.
 
-- Edit pages: `index.html`, `about.html`, `projects/index.html`
-- New project: copy `projects/example/` to `projects/<name>/` and add a card in `projects/index.html`
-- Push to `main` → live in ~1 minute
+- Forside: `index.html` · Udseende: `style.css`
+- Profilbillede: `images/kristian.jpg` (kvadratisk, fx 600×600)
+- Push til `main` → online efter ca. 1 minut
